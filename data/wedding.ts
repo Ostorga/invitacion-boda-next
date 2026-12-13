@@ -80,8 +80,9 @@ export const wedding = {
     address: "Las Arenas",
     mapEmbedUrl:
       "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3871.9299058557385!2d-89.3328056!3d13.9627778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTPCsDU3JzQ2LjAiTiA4OcKwMTknNTguMSJX!5e0!3m2!1ses!2ssv!4v1781839798696!5m2!1ses!2ssv",
-    mapUrl: "https://www.google.com/maps?q=13.9627778,-89.3328056",
-  },
+    mapUrl:
+      "https://www.google.com/maps/dir/?api=1&destination=13.9627778,-89.3328056&waypoints=13.962083,-89.334667%7C13.962056,-89.333861&travelmode=driving&dir_action=navigate",
+    },
   dressPalette: [
     { name: "Beige", className: "bg-wedding-beige" },
     { name: "Terracota", className: "bg-wedding-terracotta" },
